@@ -1,6 +1,6 @@
 - DB init en vullen
 - juiste toepassing van lean of jdbc repository (lean in test, jdbc in productie)
 - unit tests en genoeg coverage
-- check todos in code
+- check todo's in code
 - (Erik) uitrij use case afmaken
-- admin page verfraaien
+- (Oscar) admin page verfraaien
