@@ -1,5 +1,5 @@
 - (Oscar) DB init en vullen
-- juiste toepassing van lean of jdbc repository (lean in test, jdbc in productie)
+- (Oscar) juiste toepassing van lean of jdbc repository (lean in test, jdbc in productie)
 - unit tests en genoeg coverage
 - check todo's in code
 - (Oscar) admin page verfraaien
