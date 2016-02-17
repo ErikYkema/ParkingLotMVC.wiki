@@ -3,3 +3,4 @@
 - unit tests en genoeg coverage
 - check todos in code
 - uitrij use case afmaken
+- admin page verfraaien
