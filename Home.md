@@ -17,3 +17,4 @@ Instructions:
 * go to the home page, go to entrance. Drive into the parking lot with a car's license plate
 * leave the parking lot by entering again the license plate
 * check the totals and changes in totals in the maintenance pages
+* plain REST resources: are shown on the admin page
