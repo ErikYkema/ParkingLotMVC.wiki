@@ -4,3 +4,4 @@
 - check todo's in code
 - (Erik) uitrij use case afmaken
 - (Oscar) admin page verfraaien
+- swagger op rest, of andere methode om platte rest te doen
