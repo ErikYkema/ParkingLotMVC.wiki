@@ -1,3 +1,5 @@
 - DB init en vullen
 - juiste toepassing van lean of jdbc repository (lean in test, jdbc in productie)
 - unit tests en genoeg coverage
+- check todos in code
+- uitrij use case afmaken
