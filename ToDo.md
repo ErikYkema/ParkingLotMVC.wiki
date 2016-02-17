@@ -2,8 +2,5 @@
 - juiste toepassing van lean of jdbc repository (lean in test, jdbc in productie)
 - unit tests en genoeg coverage
 - check todo's in code
-- (Erik) uitrij use case afmaken
 - (Oscar) admin page verfraaien
-- (Erik) swagger op rest, of andere methode om platte rest te doen
--- GET /properties toont de ParkingLotProperties
 - kleine powerpoint
