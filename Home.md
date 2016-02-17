@@ -15,6 +15,7 @@ Instructions:
 (* setup and fill the database with cars/license plates and parking lot properties)
 (* check the list of setup data at the maintenance page.)
 * go to the home page, go to entrance. Drive into the parking lot with a car's license plate
-* leave the parking lot by entering again the license plate
-* check the totals and changes in totals in the maintenance pages
+** BAR and BAZ are unknown, ELEC generates a licenseplate with a random number, ELEC1, ELEC2, ELEC3 are electrical cars too.
+* leave the parking lot by entering again the license plate, on the exit page. The page will tell you the cost of your stay in [PotCoins](https://en.wikipedia.org/wiki/PotCoin)
+* check the usage and current totals totals in the admin page
 * plain REST resources: are shown on the admin page
