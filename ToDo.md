@@ -1,6 +1,5 @@
-- (Oscar) DB init en vullen
-- (Oscar) juiste toepassing van lean of jdbc repository (lean in test, jdbc in productie)
-- unit tests en genoeg coverage
-- check todo's in code
+- (Oscar) unit tests en genoeg coverage
+- (Oscar) todo's in code
 - (Oscar) admin page verfraaien
+- Mockito in unit tests toepassen
 - kleine powerpoint
