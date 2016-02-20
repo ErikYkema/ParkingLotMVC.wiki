@@ -1,5 +1,3 @@
 - (Oscar) unit tests en genoeg coverage
-- (Oscar) todo's in code
-- (Oscar) admin page verfraaien
 - Mockito in unit tests toepassen
 - kleine powerpoint
