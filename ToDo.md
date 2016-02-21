@@ -1,3 +1,3 @@
-- (Oscar) unit tests en genoeg coverage
+- client unit tests 
 - Mockito in unit tests toepassen
 - kleine powerpoint
